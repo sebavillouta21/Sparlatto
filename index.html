@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es-CL">
+<head>
+<meta charset="UTF-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cream: '#FBF9F5',
+              chalk: '#FFFFFF',
+              card: '#FFFFFF',
+              border: '#E4DFD7',
+              borderLight: '#EFEBE4',
+              charcoal: '#18181B',
+              muted: '#3F3F46',
+              subtle: '#71717A',
+              primary: '#9E2A2B',
+              primaryHover: '#7F2223',
+              accent: '#D4A373',
+              tertiary: '#541B1C',
+              olive: '#4A5B42',
+              oliveBg: '#EFF4ED'
+            }
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    ::selection {
+      background-color: #9E2A2B;
+      color: #FFFFFF;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+  <title>Sparlatto</title>
+<meta name='robots' content='max-image-preview:large' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='woocommerce-layout-css' href='wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='wp-content/plugins/woocommerce/assets/css/woocommerce.css' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='sparlatto-style-css' href='wp-content/themes/sparlatto-theme/style.css' media='all' />
+<script id="jquery-core-js" src="wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"Ver carrito","cart_url":"http://localhost:8080/carrito/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wc-add-to-cart-js" src="wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js"></script>
+<script data-wp-strategy="defer" defer id="wc-js-cookie-js" src="wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Mostrar contrase\u00f1a","i18n_password_hide":"Ocultar contrase\u00f1a"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="woocommerce-js" src="wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js"></script>
+<link rel="https://api.w.org/" href="http://localhost:8080/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://localhost:8080/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<meta name="generator" content="WooCommerce 11.1.0" />
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	</head>
+<body class="home blog wp-theme-sparlatto-theme bg-brand-cream text-brand-charcoal font-sans antialiased selection:bg-brand-primary selection:text-white overflow-x-hidden theme-sparlatto-theme woocommerce-no-js">
+<!-- FLOATING ULTRA-CLEAN NAVBAR -->
+<header class="sticky top-0 z-50 bg-brand-cream/85 backdrop-blur-md border-b border-brand-border/70 transition-all">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+<!-- Brand & Mini Logo -->
+<a class="flex items-center gap-3 group" href="index.html">
+<div class="relative w-10 h-10 rounded-full overflow-hidden border border-brand-border bg-white shadow-xs transition-transform duration-300 group-hover:scale-105">
+<img alt="Logo Sparlatto Angol" class="w-full h-full object-cover" src="wp-content/themes/sparlatto-theme/assets/images/logosparlatto.png">
+</div>
+<div class="flex flex-col">
+<span class="font-serif text-2xl font-bold tracking-tight text-brand-primary group-hover:text-brand-primaryHover transition-colors">Sparlatto</span>
+<span class="text-[10px] uppercase font-semibold tracking-[0.2em] text-brand-subtle -mt-0.5">Angol · Chile</span>
+</div>
+</a>
+<!-- Desktop Nav -->
+<nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-brand-muted">
+<a class="text-brand-charcoal font-semibold hover:text-brand-primary transition-colors" href="index.html">Inicio</a>
+<a class="text-brand-charcoal hover:text-brand-primary transition-colors" href="nosotros/index.html">Sobre Nosotros</a>
+<a class="text-brand-charcoal hover:text-brand-primary transition-colors" href="carta/index.html">Nuestra Carta</a>
+<a class="text-brand-charcoal hover:text-brand-primary transition-colors" href="decoracion/index.html">Decoraciones</a>
+<a class="text-brand-charcoal hover:text-brand-primary transition-colors" href="reservas/index.html">Reservas</a>
+</nav>
+<!-- Action Pill & Contact -->
+<div class="flex items-center gap-3 sm:gap-4">
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Abrir menú" class="lg:hidden flex items-center justify-center w-10 h-10 rounded-full border border-brand-border text-brand-charcoal hover:bg-brand-borderLight transition-colors" id="mobileMenuBtn">
+<span class="material-symbols-outlined text-2xl" id="mobileMenuIcon">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Nav Drawer -->
+<nav class="hidden lg:hidden border-t border-brand-border/70 bg-brand-cream" id="mobileMenu">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col py-2 text-sm font-medium text-brand-muted">
+<a class="py-3 border-b border-brand-border/60 text-brand-charcoal font-semibold" href="index.html">Inicio</a>
+<a class="py-3 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-primary transition-colors" href="nosotros/index.html">Sobre Nosotros</a>
+<a class="py-3 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-primary transition-colors" href="carta/index.html">Nuestra Carta</a>
+<a class="py-3 border-b border-brand-border/60 text-brand-charcoal hover:text-brand-primary transition-colors" href="decoracion/index.html">Decoraciones</a>
+<a class="py-3 text-brand-charcoal hover:text-brand-primary transition-colors" href="reservas/index.html">Reservas</a>
+</div>
+</nav>
+</header>
+<script>
+(function () {
+    var btn = document.getElementById('mobileMenuBtn');
+    var menu = document.getElementById('mobileMenu');
+    var icon = document.getElementById('mobileMenuIcon');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', function () {
+        var isOpen = !menu.classList.contains('hidden');
+        menu.classList.toggle('hidden', isOpen);
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        icon.textContent = isOpen ? 'menu' : 'close';
+    });
+})();
+</script>
+<main id="inicio">
+<!-- HERO SECTION: IMAGEN COMPLETA DE FONDO -->
+<section class="relative overflow-hidden min-h-[560px] lg:min-h-[680px] flex items-center">
+<div class="absolute inset-0">
+<img alt="Pizza artesanal Sparlatto recién horneada" class="w-full h-full object-cover" style="object-position: 68% center;" src="wp-content/themes/sparlatto-theme/assets/images/pizzainicial.jpg">
+<div class="absolute inset-0 bg-gradient-to-r from-brand-charcoal via-brand-charcoal/80 to-brand-charcoal/10"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal via-brand-charcoal/60 via-35% to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-16 lg:py-24 w-full">
+<div class="max-w-2xl flex flex-col items-start gap-6">
+<h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-white leading-[1.12]">
+              El punto de encuentro entre la <span class="italic font-normal text-brand-accent">alta cocina</span> y la calidez artesanal.
+            </h1>
+<p class="text-base sm:text-lg text-white/85 font-normal leading-relaxed max-w-xl">
+              Ofrecemos una gran variedad de combinaciones de pizzas, nuestros mejores platos de la casa y la tradición italiana que nos identifica, siempre con ingredientes frescos y de primera calidad.
+            </p>
+<!-- Stats Bar -->
+<div class="w-full pt-8 mt-2 border-t border-white/25 grid grid-cols-3 gap-6">
+<div>
+<p class="font-serif text-2xl sm:text-3xl font-semibold text-white">+30</p>
+<p class="text-xs font-medium text-white/70 uppercase tracking-wider mt-0.5">Variedades</p>
+</div>
+<div class="border-l border-white/25 pl-6">
+<p class="font-serif text-2xl sm:text-3xl font-semibold text-brand-accent">100%</p>
+<p class="text-xs font-medium text-white/70 uppercase tracking-wider mt-0.5">Original</p>
+</div>
+<div class="border-l border-white/25 pl-6">
+<p class="font-serif text-2xl sm:text-3xl font-semibold text-brand-accent">41</p>
+<p class="text-xs font-medium text-white/70 uppercase tracking-wider mt-0.5">Años</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- GALERÍA DE PLATOS REALES -->
+<section class="py-20 bg-brand-cream" id="galeria-platos">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+<div class="pb-8">
+<span class="text-[11px] font-bold uppercase tracking-[0.25em] text-brand-primary block mb-1">Desde Nuestra Cocina</span>
+<h2 class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-brand-charcoal">
+              Algunos de Nuestros Platos
+            </h2>
+<p class="text-brand-muted text-sm sm:text-base mt-1">Un vistazo real a lo que preparamos cada día en Sparlatto.</p>
+</div>
+<div class="relative flex items-center gap-1">
+<button aria-label="Ver platos anteriores" class="food-scroll-btn flex shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white border border-brand-border shadow-sm items-center justify-center text-brand-charcoal hover:bg-brand-borderLight transition-all disabled:opacity-0 disabled:pointer-events-none" data-dir="-1" id="foodScrollLeft">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</button>
+<div class="relative flex-1 min-w-0 overflow-hidden">
+<div class="pointer-events-none absolute left-0 top-0 bottom-0 w-10 bg-gradient-to-r from-brand-cream to-transparent z-10" id="foodFadeLeft"></div>
+<div class="flex items-stretch gap-5 overflow-x-auto no-scrollbar scroll-smooth pb-2 cursor-grab select-none" id="foodGalleryTrack">
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Filete Sparlatto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/1.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Filete Sparlatto</p>
+<p class="text-[11px] text-white/80 leading-snug mt-1.5">250 gr. del mejor filete envuelto en tocino, montado sobre una cama de champiñones, espárragos y arvejas salteadas, más crujientes papas fritas.</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Aperol" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/2.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Aperol</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Empanadas de Queso" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/3.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Empanadas de Queso</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Tabla de Crudo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/4.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Tabla de Crudo</p>
+<p class="text-[11px] text-white/80 leading-snug mt-1.5">Mini tostadas rellenas con crudo aliñado con limón, pimienta blanca, cebolla, cilantro.</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Pizza Camarón" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/6.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Pizza Camarón</p>
+<p class="text-[11px] text-white/80 leading-snug mt-1.5">Queso, camarón, tomates, aceitunas, orégano.</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Hamburguesa Sparlatto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/7.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Hamburguesa Sparlatto</p>
+<p class="text-[11px] text-white/80 leading-snug mt-1.5">Hamburguesa, cebolla pluma, queso, tocino a la plancha, palta, pepinillo, en pan tostado con mantequilla, más papas fritas.</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Variedad de Cervezas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/8.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Variedad de Cervezas</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Pizza Surtida" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/9.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Pizza Surtida</p>
+<p class="text-[11px] text-white/80 leading-snug mt-1.5">Queso, cebolla, champiñones, morrón, tocino, aceitunas.</p>
+</div>
+</div>
+<div class="group relative shrink-0 w-56 sm:w-64 aspect-[4/5] rounded-2xl overflow-hidden">
+<img alt="Lasaña" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/algunascomidas/10.jpeg">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 via-45% to-transparent"></div>
+<div class="absolute bottom-4 left-4 right-4">
+<p class="font-serif text-lg font-semibold text-white leading-tight">Lasaña</p>
+</div>
+</div>
+</div>
+<div class="pointer-events-none absolute right-0 top-0 bottom-0 w-10 bg-gradient-to-l from-brand-cream to-transparent z-10" id="foodFadeRight"></div>
+</div>
+<button aria-label="Ver más platos" class="food-scroll-btn flex shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white border border-brand-border shadow-sm items-center justify-center text-brand-charcoal hover:bg-brand-borderLight transition-all disabled:opacity-0 disabled:pointer-events-none" data-dir="1" id="foodScrollRight">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</button>
+</div>
+</div>
+<script>
+/**
+ * Permite arrastrar un carrusel horizontal con el mouse (clic sostenido),
+ * igual que un swipe táctil. Se reutiliza en todos los carruseles del sitio.
+ */
+function sparlattoHabilitarArrastre(el) {
+    var activo = false;
+    var movido = false;
+    var startX = 0;
+    var startScroll = 0;
+
+    el.addEventListener('mousedown', function (e) {
+        e.preventDefault();
+        activo = true;
+        movido = false;
+        startX = e.pageX;
+        startScroll = el.scrollLeft;
+        el.classList.add('cursor-grabbing');
+    });
+
+    window.addEventListener('mouseup', function () {
+        if (!activo) return;
+        activo = false;
+        el.classList.remove('cursor-grabbing');
+    });
+
+    window.addEventListener('mousemove', function (e) {
+        if (!activo) return;
+        var delta = e.pageX - startX;
+        if (Math.abs(delta) > 5) movido = true;
+        el.scrollLeft = startScroll - delta;
+    });
+
+    el.addEventListener('click', function (e) {
+        if (movido) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+    }, true);
+}
+
+(function () {
+    var track = document.getElementById('foodGalleryTrack');
+    var scrollLeft = document.getElementById('foodScrollLeft');
+    var scrollRight = document.getElementById('foodScrollRight');
+    var fadeLeft = document.getElementById('foodFadeLeft');
+    var fadeRight = document.getElementById('foodFadeRight');
+    if (!track) return;
+
+    sparlattoHabilitarArrastre(track);
+
+    function updateUI() {
+        var maxScroll = track.scrollWidth - track.clientWidth;
+        var atStart = track.scrollLeft <= 4;
+        var atEnd = track.scrollLeft >= maxScroll - 4;
+        if (scrollLeft) scrollLeft.disabled = atStart;
+        if (scrollRight) scrollRight.disabled = maxScroll <= 4 || atEnd;
+        if (fadeLeft) fadeLeft.classList.toggle('hidden', atStart);
+        if (fadeRight) fadeRight.classList.toggle('hidden', maxScroll <= 4 || atEnd);
+    }
+
+    [scrollLeft, scrollRight].forEach(function (btn) {
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var dir = parseInt(btn.dataset.dir, 10);
+            track.scrollBy({ left: dir * 280, behavior: 'smooth' });
+        });
+    });
+
+    track.addEventListener('scroll', updateUI);
+    window.addEventListener('resize', updateUI);
+    updateUI();
+})();
+</script>
+</section>
+<!-- MENÚ INTERACTIVO & CARTA DIGITAL -->
+<section class="py-24 bg-white border-y border-brand-border/60" id="carta-digital">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+<!-- Section Header -->
+<div class="pb-10 border-b border-brand-border/80">
+<span class="text-[11px] font-bold uppercase tracking-[0.25em] text-brand-primary block mb-1">Experiencia Gastronómica</span>
+<h2 class="font-serif text-3xl sm:text-4xl font-medium tracking-tight text-brand-charcoal">
+              Nuestra Carta
+            </h2>
+<p class="text-brand-muted text-sm sm:text-base mt-1">Explora nuestras categorías y descubre todo lo que tenemos para ti.</p>
+</div>
+<!-- Carrusel de Categorías -->
+<div class="relative flex items-center gap-1 pt-10">
+<button aria-label="Ver categorías anteriores" class="cat-scroll-btn flex shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white border border-brand-border shadow-sm items-center justify-center text-brand-charcoal hover:bg-brand-cream transition-all disabled:opacity-0 disabled:pointer-events-none" data-dir="-1" id="homeCatScrollLeft">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</button>
+<div class="relative flex-1 min-w-0 overflow-hidden">
+<div class="pointer-events-none absolute left-0 top-0 bottom-0 w-10 bg-gradient-to-r from-white to-transparent z-10" id="homeCatFadeLeft"></div>
+<div class="flex items-stretch gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-2 cursor-grab select-none" id="homeCatTrack">
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=pizzas">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Pizzas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/pizzas.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Pizzas</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Te ofrecemos una variada combinación de pizzas para escoger la que más te guste.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=sandwiches">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Sandwiches" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/sandwiches.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Sandwiches</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Churrascos, Chacareros... ¿o prefieres un Barros Luco? ¡Los tenemos todos!</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=hamburguesas">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Hamburguesas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/hamburguesas.jpeg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Hamburguesas</h3>
+<p class="text-sm text-brand-muted leading-relaxed">No puedes dejar de probar nuestras hamburguesas, con la mejor carne de Angol.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=mejores-platos">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Mejores Platos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/mejores-platos.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Mejores Platos</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Carnes, pescados y mariscos preparados a la altura de los mejores paladares.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=entrada-de-ensaladas">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Entrada de Ensaladas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/entrada-de-ensaladas.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Entrada de Ensaladas</h3>
+<p class="text-sm text-brand-muted leading-relaxed">El acompañamiento perfecto para tu comida: una ensalada fresca y liviana.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=entradas-y-tablas">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Entradas y Tablas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/entradas-y-tablas.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Entradas y Tablas</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Podrás seleccionar entre tablas para compartir, empanadas y mucho más.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=postres">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Postres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/postres.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Postres</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Cierra ese momento especial con un rico postre. Tienes mucho para elegir.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=pasteleria">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Pastelería" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/pasteleria.jpeg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Pastelería</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Tortas, kuchenes y panqueques recién hechos para acompañar tu once.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=tragos-y-licores">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Tragos y Licores" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/tragos-y-licores.png">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Tragos y Licores</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Piscos, tragos clásicos y cócteles para acompañar tu comida.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=bebidas">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Bebidas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/bebidas.jpeg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Bebidas</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Bebidas, jugos naturales y limonada bien fría.</p>
+</div>
+</a>
+<a class="group shrink-0 w-64 bg-white border border-brand-border rounded-2xl overflow-hidden flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300" href="carta/index.html?categoria=agregados">
+<div class="relative w-full aspect-[4/3] bg-brand-cream flex items-center justify-center overflow-hidden">
+<img alt="Agregados" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/categorias/agregados.jpg">
+</div>
+<div class="p-5 flex flex-col gap-2">
+<h3 class="font-serif text-lg font-bold text-brand-primary uppercase tracking-wide group-hover:text-brand-primaryHover transition-colors">Agregados</h3>
+<p class="text-sm text-brand-muted leading-relaxed">Complementa tu sándwich o hamburguesa con nuestros agregados fríos o calientes.</p>
+</div>
+</a>
+</div>
+<div class="pointer-events-none absolute right-0 top-0 bottom-0 w-10 bg-gradient-to-l from-white to-transparent z-10" id="homeCatFadeRight"></div>
+</div>
+<button aria-label="Ver más categorías" class="cat-scroll-btn flex shrink-0 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-white border border-brand-border shadow-sm items-center justify-center text-brand-charcoal hover:bg-brand-cream transition-all disabled:opacity-0 disabled:pointer-events-none" data-dir="1" id="homeCatScrollRight">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</button>
+</div>
+<script>
+(function () {
+    var track = document.getElementById('homeCatTrack');
+    var scrollLeft = document.getElementById('homeCatScrollLeft');
+    var scrollRight = document.getElementById('homeCatScrollRight');
+    var fadeLeft = document.getElementById('homeCatFadeLeft');
+    var fadeRight = document.getElementById('homeCatFadeRight');
+    if (!track) return;
+
+    sparlattoHabilitarArrastre(track);
+
+    function updateUI() {
+        var maxScroll = track.scrollWidth - track.clientWidth;
+        var atStart = track.scrollLeft <= 4;
+        var atEnd = track.scrollLeft >= maxScroll - 4;
+        if (scrollLeft) scrollLeft.disabled = atStart;
+        if (scrollRight) scrollRight.disabled = maxScroll <= 4 || atEnd;
+        if (fadeLeft) fadeLeft.classList.toggle('hidden', atStart);
+        if (fadeRight) fadeRight.classList.toggle('hidden', maxScroll <= 4 || atEnd);
+    }
+
+    [scrollLeft, scrollRight].forEach(function (btn) {
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+            var dir = parseInt(btn.dataset.dir, 10);
+            track.scrollBy({ left: dir * 280, behavior: 'smooth' });
+        });
+    });
+
+    track.addEventListener('scroll', updateUI);
+    window.addEventListener('resize', updateUI);
+    updateUI();
+})();
+</script>
+<div class="pt-10 text-center">
+<a class="inline-flex items-center gap-2 text-sm font-semibold text-brand-primary hover:text-brand-primaryHover" href="carta/index.html">
+<span>Ver la Carta completa</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- BAZAR & RINCÓN DEL HOGAR SPARLATTO -->
+<section class="py-24 bg-brand-cream" id="bazar">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Left Presentation -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 text-brand-accent text-xs uppercase font-bold tracking-widest">
+<span class="material-symbols-outlined text-base">home_pin</span>
+<span>Boutique de Autor en Angol</span>
+</div>
+<h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight text-brand-charcoal">
+              Descubre hermosos artículos de decoración
+            </h2>
+<p class="text-brand-muted text-base leading-relaxed">
+              En Sparlatto la pasión por los detalles trasciende el paladar. En nuestro rincón bazar podrás encontrar piezas exclusivas de diseño contemporáneo pensadas para transformar tu espacio.
+            </p>
+</div>
+<!-- Right Gallery Cards -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-8">
+<div class="group rounded-3xl overflow-hidden border border-brand-border/80 hover:shadow-lg transition-all duration-300">
+<div class="w-full aspect-[4/3] bg-white">
+<img alt="Decoración disponible en Sparlatto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/decoraciones/3c30d8bb4de024b485237e121d246cd9_fit.jpg">
+</div>
+</div>
+<div class="group rounded-3xl overflow-hidden border border-brand-border/80 hover:shadow-lg transition-all duration-300">
+<div class="w-full aspect-[4/3] bg-white">
+<img alt="Decoración disponible en Sparlatto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="wp-content/themes/sparlatto-theme/assets/images/decoraciones/17d9542cc430ab0c30b8e7e53ed9cb02_fit.jpg">
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- UNDERSTATED LUXURY FOOTER -->
+<footer class="bg-brand-charcoal text-brand-chalk/80 pt-16 pb-12 border-t border-brand-charcoal/30">
+<div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+<!-- Brand Info -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-white shrink-0">
+<img alt="Sparlatto" class="w-full h-full object-cover" src="wp-content/themes/sparlatto-theme/assets/images/logosparlatto.png">
+</div>
+<span class="font-serif text-2xl font-bold tracking-tight text-white">Sparlatto</span>
+</div>
+<p class="text-xs text-white/60 leading-relaxed max-w-sm">
+            Pizzería de masa madre, las mejores carnes seleccionadas de Angol, cafetería y bazar de decoración en una atmósfera cálida y de autor.
+          </p>
+<div class="flex items-center gap-3 pt-2">
+<a class="w-8 h-8 rounded-full bg-white/10 hover:bg-brand-primary flex items-center justify-center text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-white/10 hover:bg-brand-primary flex items-center justify-center text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-white/10 hover:bg-emerald-600 flex items-center justify-center text-white transition-colors" href="https://wa.me/56987654321" target="_blank">
+<span class="material-symbols-outlined text-sm">chat</span>
+</a>
+</div>
+</div>
+<!-- Navigation Links -->
+<div class="lg:col-span-3 flex flex-col gap-3">
+<p class="text-xs font-bold uppercase tracking-wider text-white">Navegación</p>
+<div class="flex flex-col gap-2 text-xs text-white/70">
+<a class="hover:text-white transition-colors" href="index.html">Inicio</a>
+<a class="hover:text-white transition-colors" href="nosotros/index.html">Sobre Nosotros</a>
+<a class="hover:text-white transition-colors" href="carta/index.html">Carta Digital</a>
+<a class="hover:text-white transition-colors" href="decoracion/index.html">Decoraciones</a>
+<a class="hover:text-white transition-colors" href="reservas/index.html">Reservar Mesa</a>
+</div>
+</div>
+<!-- Hours & Location -->
+<div class="lg:col-span-4 flex flex-col gap-3 text-xs text-white/70">
+<p class="text-xs font-bold uppercase tracking-wider text-white">Contacto &amp; Horarios</p>
+<p>Manuel Bunster 389, Angol</p>
+<p>Lun - Sáb: 10:00 a 23:30 hrs<br>Dom: 12:00 a 18:00 hrs</p>
+<p class="pt-1 text-white/90">contacto@sparlatto.cl</p>
+</div>
+</div>
+<div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+<p>© 2026 Sparlatto Pizzería &amp; Restaurant. Todos los derechos reservados.</p>
+<p class="text-[11px]">Diseño Editorial &amp; Gastronómico · Angol</p>
+</div>
+</div>
+</footer>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/sparlatto-theme/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<script type='text/javascript'>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<script id="sourcebuster-js-js" src="wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"http://localhost:8080/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script id="wc-order-attribution-js" src="wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"http://localhost:8080/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=http://localhost:8080/wp-includes/js/wp-emoji-loader.min.js
+</script>
+</body>
+</html>
